@@ -1,6 +1,6 @@
 {
-  "mis_a_jour": "2026-12-16T01:58:31.330084+00:00",
-  "cout_mois": 31.72,
+  "mis_a_jour": "2026-12-16T16:47:07.615554+00:00",
+  "cout_mois": 32.95,
   "projets": {
     "etabl-ia.fr": {
       "id": "3a6a9f92-bf5b-4ee9-9c8a-9ee7f48b18bd",
@@ -12,7 +12,7 @@
           "id": "6bc1ec94-f173-4b9c-920b-9c641c851018",
           "nom": "scw-zealous-molina",
           "type": "DEV1-L",
-          "etat": "running",
+          "etat": "stopped",
           "ip": "212.47.240.181",
           "zone": "fr-par-1",
           "tarif_heure": 0.048
